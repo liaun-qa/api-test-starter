@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# 密钥与本地配置
+.env
+config/local.yaml
+
+# 运行产物
+reports/*.html
+allure-results/
+logs/
+screenshots/
+
+.vscode/
+.idea/
+.DS_Store
